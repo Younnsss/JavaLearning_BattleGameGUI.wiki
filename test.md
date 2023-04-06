@@ -4,9 +4,9 @@
   GET /users
 ```
 
-| Parameter | Type     | Description                |
+| Parameter | Security     | Description                |
 | :-------- | :------- | :------------------------- |
-| `name` | `string` | **Required**. Your API key |
+| `name` | `USER` | nom, prénom, surnom de l’utilisateur. Il faut donc chercher dans PLUSIEURS champs dans la db |
 
 #### Get item
 
