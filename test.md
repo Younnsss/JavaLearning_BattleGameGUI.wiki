@@ -4,9 +4,10 @@
   GET /users
 ```
 
-| Parameter | Security     | Description                |
-| :-------- | :------- | :------------------------- |
-| `name` | `USER` | nom, prénom, surnom de l’utilisateur. Il faut donc chercher dans PLUSIEURS champs dans la db |
+| Parameter  | Description                |
+| :-------- | :------------------------- |
+| `name` | nom, prénom, surnom de l’utilisateur. Il faut donc chercher dans PLUSIEURS champs dans la db |
+| `name` | nom, prénom, surnom de l’utilisateur. Il faut donc chercher dans PLUSIEURS champs dans la db |
 
 #### Get item
 
