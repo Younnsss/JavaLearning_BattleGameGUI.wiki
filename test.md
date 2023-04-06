@@ -1,14 +1,12 @@
-## API Reference
-
-#### Get all items
+## Trombinoscope
 
 ```http
-  GET /api/items
+  GET /users
 ```
 
 | Parameter | Type     | Description                |
 | :-------- | :------- | :------------------------- |
-| `api_key` | `string` | **Required**. Your API key |
+| `name` | `string` | **Required**. Your API key |
 
 #### Get item
 
