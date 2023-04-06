@@ -28,5 +28,33 @@
 
 #### Retourne toutes les informations publiques de l’utilisateur. Ces informations peuvent dépendre en fonction des utilisateurs (si un utilisateur ne veut pas que son numéro de tél soit public par exemple, on ne le retourne pas)
 
-Nom, prénom, surnom, numéro étudiant, e-mail utt, e-mail perso, discord, branche, filière, semestre, sexe, image, associations, cotisation BDE, emploi du temps, UEs, date de naissance, numéro de téléphone, nationnalité, adresse
+#### Nom, prénom, surnom, numéro étudiant, e-mail utt, e-mail perso, discord, branche, filière, semestre, sexe, image, associations, cotisation BDE, emploi du temps, UEs, date de naissance, numéro de téléphone, nationnalité, adresse
 
+
+```http
+  GET /users/birthday
+```
+
+#### Retourne la liste d’utilisateur dont c’est l’anniversaire aujourd’hui
+
+## Guide des UEs
+
+```http
+  GET /ues
+```
+
+#### Retourne la liste des UEs matchant les paramètres fournis
+
+#### Les données renvoyées sont : id, code, nom, type de crédits, est-ce que l’ue est fermée
+
+| Parameter  | Description                |
+| :-------- | :------------------------- |
+| `code` | pas besoin d’être exact |
+| `category` | CS, TM, … |
+| `closed` | true ou false, ou rien |
+| `branch` | la branche de l’UE |
+| `filiere` | la filière de l’UE |
+| `` |  |
+| `` |  |
+| `` |  |
+| `` |  |
