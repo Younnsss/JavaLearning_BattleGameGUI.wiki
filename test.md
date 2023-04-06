@@ -54,7 +54,11 @@
 | `closed` | true ou false, ou rien |
 | `branch` | la branche de l’UE |
 | `filiere` | la filière de l’UE |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `langage` | “fr” ou “en” |
+| `semester` | A (autumn) ou S (spring) |
+
+```http
+  GET /ues/{id}
+```
+
+#### Retourne le détail d’une UE en particulier
