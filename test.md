@@ -15,10 +15,8 @@
 | `semester` | Le numéro du semestre |
 | `phone` | Le numéro de téléphone |
 | `mail` | L’email personnel de l’utilisateur |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
+| `is_student` | true ou false. Est-ce que l’utilisateur est un étudiant ou un employé/enseignant |
+| `page` | Le numéro de la page a renvoyer (page = 1 : on renvoie les x premiers résultats ; page = 2 : on renvoie les résultats x+1 à 2*x) |
 
 #### Get item
 
