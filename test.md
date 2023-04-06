@@ -62,7 +62,7 @@
 | `langage` | “fr” ou “en” |
 | `semester` | A (autumn) ou S (spring) |
 
-### UEsIds
+### UE
 
 ```http
   GET /ues/{id}
