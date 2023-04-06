@@ -1,6 +1,6 @@
 ## Trombinoscope
 
-###Retourne la liste d’utilisateur qui suivent le critère demandé
+#### Retourne la liste d’utilisateur qui suivent le critère demandé
 
 ```http
   GET /users
