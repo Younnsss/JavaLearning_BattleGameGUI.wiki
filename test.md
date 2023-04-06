@@ -15,6 +15,10 @@
 | `semester` | Le numéro du semestre |
 | `phone` | Le numéro de téléphone |
 | `mail` | L’email personnel de l’utilisateur |
+| `` |  |
+| `` |  |
+| `` |  |
+| `` |  |
 
 #### Get item
 
