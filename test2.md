@@ -17,3 +17,13 @@ Liste des fonctionnalités du site étu
 - Connexion OAuth (OpenID plus exactement)
    -  connecter par Google / Facebook / Github
        - Pas pour une première authentification, on a besoin des infos étudiantes
+
+## Dashboard
+
+- Accès rapide à divers informations
+  - Prochains events
+  - Notifications
+  - Prochains cours du jour
+  - Liste des UEs
+  - Dernières photos argentique
+  - Anniversaires du jour
