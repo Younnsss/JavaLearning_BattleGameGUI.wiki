@@ -61,52 +61,51 @@ En tant qu’utilisateur
 ●	Voir qui est présent/absent sur un créneau précis
 
 ## Trombinoscope
-●	 Liste des étudiants
-●	 Trier selon divers paramètres
-●	Accéder à son profil
+- Liste des étudiants
+- Trier selon divers paramètres
+- Accéder à son profil
 
 ## Guide des UEs
-●	Liste des UEs
-●	Liste des UEs de l’utilisateur
-●	Détails d’une UE
-●	Recherche d’une UE
-○	Par nom
-○	Par catégorie
-○	Proposition du site etu en fonction des UEs faites précédemment
-●	Commentaire des UEs
-○	Dispo uniquement pour les étudiants
-○	Modération
-○	Signalement
-●	Annales
-○	Dispo uniquement pour les étudiants
-○	Modération
-○	Signalement d’un problème
-■	L’annale est disponible à tous dès l’ajout
-■	Au bout de 2 signalements, l’annale est enlevé, sauf si validation explicite d’un modérateur
-●	Synchronisation à partir de l’UTT
-○	Parsing du guide des UEs PDF
-○	Parsing d’un CSV fournit par l’UTT
-●	Rendre publique (accessible sans connexion au site etu). De cette manière on pourrait envisager de devenir LE guide des UEs en ligne.
-●	Big data : suggestion d’UE
-●	Créneaux d’UE
-○	Voir tous les créneaux de CM/TD/TP liés à une UE
-○	Voir les étudiants d’un créneau
-○	Comparer les edt d’un créneau avec le cumul d’edt
-○	Pouvoir échanger facilement son TD avec un autre en proposant publiquement son TD
-○	Pouvoir répondre par commentaire public à un échange de TD
-●	Possibilité de faire des commentaires anonymes
-●	Commentaire anonyme ?
-●	Fil de discussion par commentaire
-●	upvote un comm
-●	Notation avec 5 étoiles d’une UE
-○	Obliger un commentaire ?
-○	Notation par axe
-●	Pédagogie
-●	Difficulté de validation
-●	Adéquation entre énoncé et contenu
-●	Respect des modalités d’évaluation
-●	Contenu au goût du jour
-●	Disponibilité et qualité des ressources
+- Liste des UEs
+- Liste des UEs de l’utilisateur
+- Détails d’une UE
+- Recherche d’une UE
+  - Par nom
+  - Par catégorie
+  - Proposition du site etu en fonction des UEs faites précédemment
+- Commentaire des UEs
+  - Dispo uniquement pour les étudiants
+  - Modération
+  - Signalement
+- Annales
+  - Dispo uniquement pour les étudiants
+  - Modération
+  - Signalement d’un problème
+     - L’annale est disponible à tous dès l’ajout
+     - Au bout de 2 signalements, l’annale est enlevé, sauf si validation explicite d’un modérateur
+- Synchronisation à partir de l’UTT
+  - Parsing d’un CSV fournit par l’UTT
+- Rendre publique (accessible sans connexion au site etu). De cette manière on pourrait envisager de devenir LE guide des UEs en ligne.
+- Big data : suggestion d’UE
+- Créneaux d’UE
+  - Voir tous les créneaux de CM/TD/TP liés à une UE
+  - Voir les étudiants d’un créneau
+  - Comparer les edt d’un créneau avec le cumul d’edt
+  - Pouvoir échanger facilement son TD avec un autre en proposant publiquement son TD
+  - Pouvoir répondre par commentaire public à un échange de TD
+- Possibilité de faire des commentaires anonymes
+- Commentaire anonyme ?
+- Fil de discussion par commentaire
+- upvote un comm
+- Notation avec 5 étoiles d’une UE
+  - Obliger un commentaire ?
+  - Notation par axe
+  - Pédagogie
+  - Difficulté de validation
+  - Adéquation entre énoncé et contenu
+  - Respect des modalités d’évaluation
+  - Contenu au goût du jour
+  - Disponibilité et qualité des ressources
 
 ## Profil scolarité des étudiants
 ●	Obtention des notes des UEs depuis le CEDRE
